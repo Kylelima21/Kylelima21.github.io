@@ -14,16 +14,15 @@ title: "Biodiversity Monitoring"
 ![{{< meta photos.biodiversity.inline.caption >}}]({{< meta photos.biodiversity.inline.file >}})
 :::
 
-- Long-term change in bird communities in Acadia National Park, including 51 years of winter bird data and 66 years of breeding bird data.
-- Fall waterbird migration trends off the Acadia coast.
-- Participatory science: building and maintaining biodiversity early-detection tools for Acadia National Park and Maine Coast Heritage Trust managers and stewards, drawing on iNaturalist and eBird observations.
+- Innovating new monitoring methods through integration with edge-computing and computer vision.
 - Comparing survey methods, such as human observers versus automated sound ID.
+- How environmental conditions and survey protocols affect detection of eastern forest owls.
+- Participatory science: building and maintaining biodiversity early-detection tools for Acadia National Park and Maine Coast Heritage Trust managers and stewards, drawing on iNaturalist and eBird observations.
 
 ## Related publications
 
-- Lima, K.A., Benz, S., Nelson, P.R., Townsend, W., and Fisichelli, N.A. (2022). Acadia National Park winter birds: 51 years of change along the coast of Maine. *Northeastern Naturalist*, 29 (4). [doi:10.1656/045.029.0404](https://doi.org/10.1656/045.029.0404)
 - Goodman, B.D., Lima, K.A., Benz, S., Fisichelli, N.A., and Kitzes, J. (2025). Humans outperform Merlin Sound ID in field-based point-count surveys. *Ornithological Applications*, 127 (4). [doi:10.1093/ornithapp/duaf049](https://doi.org/10.1093/ornithapp/duaf049)
-- Audier, J., Lima, K.A., Davis, R.B., and Nadeau, C.P. (*Accepted*). Decreased abundance and community shifts of breeding birds in the coastal spruce-fir forests of Acadia National Park over 66 years. *Avian Conservation and Ecology*.
-- Lima, K.A., Miller-Rushing, A.J., Nadeau, C.P., Walker, K., Wheeler, J.S., and Fisichelli, N.A. (*Accepted*). Science from the people, for the parks: How citizen science can aid management in two national parks in Maine, USA. *Park Stewardship Forum*.
+- Lima, K.A., Call, E.M., Hodgman, T.P., Potter, D.S., Gallo, S., and Blomberg, E.J. (2020). Environmental conditions and call-broadcast influence detection of eastern forest owls during standardized surveys. Ornithological Applications, 122 (3). [doi:10.1093/condor/duaa016](https://doi:10.1093/condor/duaa016)
+- Lima, K.A., Miller-Rushing, A.J., Nadeau, C.P., Walker, K., Wheeler, J.S., and Fisichelli, N.A. (*Accepted*). Science from the people, for the parks: How citizen science can aid management in two national parks in Maine, USA. *Parks Stewardship Forum*.
 
 [All publications →](../publications.qmd)

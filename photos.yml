@@ -46,7 +46,7 @@ photos:
     # --- RESEARCH PAGE: photo with caption in the middle of the page. Recommended 1600 x 1067 px (3:2). ---
     inline:
       file: images/max.jpg
-      caption: "Fellow Max Chalfin-Jacobs managing ARUs. Photo by Connor Nordmann."
+      caption: "Former fellow Max Chalfin-Jacobs managing ARUs. Photo by Connor Nordmann."
 
   wildlife:
     card:

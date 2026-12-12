@@ -14,13 +14,15 @@ title: "Wildlife Ecology"
 ![{{< meta photos.wildlife.inline.caption >}}]({{< meta photos.wildlife.inline.file >}})
 :::
 
-- How environmental conditions and survey protocols affect detection of eastern forest owls.
+- Long-term change in bird communities, including 51 years of winter bird data and 66 years of breeding bird data.
+- Fall waterbird migration trends off the Maine coast.
 - How land-use change affects scavenging by mesocarnivores in a savanna agroecosystem (field research in Eswatini).
 - Field studies of Bicknell's Thrush and Spruce Grouse, plus songbird banding and marsh bird surveys across Maine and Idaho.
 
 ## Related publications
 
-- Lima, K.A., Call, E.M., Hodgman, T.P., Potter, D.S., Gallo, S., and Blomberg, E.J. (2020). Environmental conditions and call-broadcast influence detection of eastern forest owls during standardized surveys. *Ornithological Applications*, 122 (3). [doi:10.1093/condor/duaa016](https://doi.org/10.1093/condor/duaa016)
+- Lima, K.A., Benz, S., Nelson, P.R., Townsend, W., and Fisichelli, N.A. (2022). Acadia National Park winter birds: 51 years of change along the coast of Maine. Northeastern Naturalist, 29 (4). [doi:10.1656/045.029.0404](https://doi:10.1656/045.029.0404)
+- Audier, J., Lima, K.A., Davis, R.B., and Nadeau, C.P. (*Accepted 2026*). Decreased abundance and community shifts of breeding birds in the coastal spruce-fir forests of Acadia National Park over 66 years. Avian Conservation and Ecology.
 - Lima, K.A., Stevens, N., Wisely, S.M., Fletcher Jr, R.J., Monadjem, A., Austin, J.D., Mahlabae, T., and McCleery, R.A. (2021). Landscape heterogeneity and woody encroachment decrease mesocarnivore scavenging in a savanna agroecosystem. *Rangeland Ecology & Management*, 78 (1). [doi:10.1016/j.rama.2021.06.003](https://doi.org/10.1016/j.rama.2021.06.003)
 
 [All publications →](../publications.qmd)

@@ -15,7 +15,7 @@ page-layout: article
 :::
 
 ::: about-text
-I lead research on forests and wildlife in and beyond Acadia National Park, working with a small science team and with participatory scientists who help with research and monitoring.
+I research forests and wildlife to inform and improve management. I work with [Schoodic Institute at Acadia National Park](https://schoodicinstitute.org/) and am in a Ph.D. program at the Univseristy of Maine with Dr. Sydne Record. My current projects are focused on innovating new biodiversity monitoring methods and techniques through edge-computing integration and interdisciplinary science.
 :::
 :::
 
@@ -60,13 +60,13 @@ I currently work in two research labs. Learn more about these labs by clicking t
   <a class="lab-card" href="https://cpnadeau.github.io/" target="_blank" rel="noopener">
     <span class="lab-org">Schoodic Institute at Acadia National Park</span>
     <span class="lab-name">Climate Adaptation Science Program</span>
-    <span class="lab-pi">Led by Chris Nadeau</span>
+    <span class="lab-pi">Led by Dr. Chris Nadeau</span>
     <span class="lab-go">Visit lab website →</span>
   </a>
   <a class="lab-card" href="https://sites.google.com/maine.edu/record-lab/home?authuser=0" target="_blank" rel="noopener">
     <span class="lab-org">University of Maine</span>
     <span class="lab-name">Record Lab</span>
-    <span class="lab-pi">Led by Sydne Record</span>
+    <span class="lab-pi">Led by Dr. Sydne Record</span>
     <span class="lab-go">Visit lab website →</span>
   </a>
 </div>
